@@ -1,0 +1,27 @@
+##### 传输加密类型 none sm2 rsa
+crypt_transmit: 'none'
+# crypt_transmit: 'sm2'
+
+##### 显示加密类型 none aes
+crypt_display: 'none'
+# crypt_display: 'aes'
+
+##### 登录类型 x-auth（一直用一直更新） bearer（超时禁用） api_key（超时禁用）
+auth_type: 'bearer'
+# auth_type: 'x-auth'
+# auth_type: 'api_key'
+
+##### token 超时时间(单位秒) 86400=1d 120=2m
+expired_ts: 186400
+# expired_ts: 120
+
+##### 数据库配置
+mysql_host: '127.0.0.1'
+mysql_port: 3306
+mysql_dbname: 'dbname'
+mysql_username: 'root'
+mysql_password: 'password'
+
+##### 服务配置
+server_host: '0.0.0.0'
+server_port: 9898

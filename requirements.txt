@@ -1,0 +1,11 @@
+pyyaml
+pycryptodome
+gmssl
+python-jose
+sqlalchemy
+fastapi
+openapi
+fastapi-cdn-host
+
+
+pip install  python-jose -i https://pypi.tuna.tsinghua.edu.cn/simple
